@@ -1,0 +1,48 @@
+# dependencies
+node_modules/
+functions/node_modules/
+
+# next
+.next/
+out/
+
+# env — never commit real values
+.env
+.env.local
+.env.*.local
+functions/.env
+functions/.env.local
+
+# keep the placeholder example
+!.env.example
+
+# local records, exports, backups
+local-records/
+exports/
+backups/
+
+# firebase
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+*service-account*.json
+serviceAccountKey*.json
+/functions/lib/
+
+# build artifacts
+*.tsbuildinfo
+
+# Owner creation script (keep in repo, listed here for completeness)
+# /scripts/create-owner.ts
+
+# misc
+.DS_Store
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
